@@ -1,79 +1,40 @@
-# Hi, I'm Abdirahman Muse 👋
-
-### Junior AWS DevOps / Cloud Engineer | Platform Engineering
-
-📍 Vienna, Austria  
-🌍 Open to Junior DevOps, Cloud Engineering and Platform Engineering opportunities.
-
-I am building practical skills in cloud infrastructure, automation, containerization and Kubernetes-based deployments.
-
-My focus is on designing and managing cloud infrastructure using Infrastructure as Code and modern DevOps practices.
-
-## 🚀 Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Cloud | AWS (EC2, VPC, IAM, S3, RDS, ECR, EKS, CloudWatch) |
-| Infrastructure as Code | Terraform |
-| Containers | Docker, Kubernetes |
-| CI/CD | GitHub Actions, Jenkins |
-| GitOps | Argo CD |
-| Configuration & Packaging | Helm |
-| Operating Systems | Linux |
-| Scripting | Python, Bash |
-| Version Control | Git, GitHub |
-
 ## 🏗️ Featured Projects
 
 ### 1. ZenPharma – AWS Cloud Infrastructure
-**Terraform | AWS | EKS | RDS | VPC | IAM**
 
-Infrastructure as Code project focused on provisioning AWS infrastructure for a cloud-native application.
+**Technologies:** AWS | Terraform | EKS | RDS | VPC | IAM | ECR
 
-Repository: [infra](https://github.com/MuseDevOps-Labs/infra)
+Designed and provisioned cloud infrastructure for a cloud-native pharmaceutical application using Terraform.
 
-### 2. ZenPharma – Frontend
-**React | Docker | Nginx | Kubernetes | GitHub Actions**
+- Infrastructure as Code (IaC) with Terraform.
+- AWS networking with public, private and database subnets.
+- Amazon EKS for Kubernetes orchestration.
+- Amazon RDS for PostgreSQL database services.
+- AWS IAM roles and policies for secure access.
+- Amazon ECR for container image storage.
 
-Containerized frontend application with a CI/CD workflow and Kubernetes deployment integration.
+🔗 **[View Infrastructure Repository](https://github.com/MuseDevOps-Labs/infra)**
 
-Repository: [frontend](https://github.com/MuseDevOps-Labs/frontend)
+### 2. ZenPharma – Frontend Application
 
-### 3. ZenPharma – Backend
-**Microservices | Docker | AWS**
+**Technologies:** React | Docker | Nginx | Kubernetes | GitHub Actions
 
-Backend services for the ZenPharma application.
+Developed a containerized frontend application with automated CI/CD workflows and Kubernetes deployment integration.
 
-Repository: [backend](https://github.com/MuseDevOps-Labs/backend)
+🔗 **[View Frontend Repository](https://github.com/MuseDevOps-Labs/frontend)**
 
-### 4. ZenPharma – GitOps
-**Argo CD | Kubernetes | Helm**
+### 3. ZenPharma – Backend Services
 
-GitOps repository for managing Kubernetes application deployment configurations.
+**Technologies:** Microservices | Docker | AWS
 
-Repository: [gitops](https://github.com/MuseDevOps-Labs/gitops)
+Backend services for the ZenPharma cloud-native application.
 
-## 🎯 Current Focus
+🔗 **[View Backend Repository](https://github.com/MuseDevOps-Labs/backend)**
 
-- AWS Cloud Engineering
-- Terraform and Infrastructure as Code
-- Kubernetes and Amazon EKS
-- CI/CD automation
-- GitOps with Argo CD
-- Platform Engineering and DevSecOps
+### 4. ZenPharma – GitOps Deployment
 
-## 📜 Certifications & Learning
+**Technologies:** Kubernetes | Argo CD | Helm | GitOps
 
-- IBM Introduction to Software Engineering – Completed
-- IBM Introduction to Cloud Computing – Completed
-- AWS and Kubernetes certification preparation
+GitOps configuration repository for managing Kubernetes application deployments.
 
-## 🤝 Connect With Me
-
-- **LinkedIn:** [Abdirahman Muse](https://www.linkedin.com/in/abdirahman-muse/)
-- **GitHub:** [@MuseDevOps](https://github.com/MuseDevOps)
-- **Email:** muse9536@gmail.com
-
----
-
-*Building practical cloud engineering skills through hands-on projects and continuous learning.*
+🔗 **[View GitOps Repository](https://github.com/MuseDevOps-Labs/gitops)**
